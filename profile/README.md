@@ -33,10 +33,10 @@ Both projects are agent-agnostic. Coi runs these inside isolated containers, wit
 - Codex - OpenAI's coding agent
 - pi - the coding assistant from pi.dev
 - omp - a coding agent in the pi family
-- goose - the open-source coding agent from Block
+- goose - the open-source agent from the Agentic AI Foundation
 
 CoiPond has adapters for Claude Code and Aider.
 
 ## License
 
-Released under the MIT License, (c) Maciej Mensfeld.
+Licensed under the MIT License, (c) Maciej Mensfeld.
